@@ -34,5 +34,5 @@ Content-Type: application/json
   "diretor": "Christopher Nolan"
 }
 
-### Deletar um filme (Substitua o 1 pelo ID real do banco)
+###
 DELETE http://localhost:3000/filmes/1
